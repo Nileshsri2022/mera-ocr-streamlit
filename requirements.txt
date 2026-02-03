@@ -1,0 +1,7 @@
+streamlit
+paddleocr==2.8.1
+paddlepaddle==3.2.1
+pillow
+opencv-python-headless
+shapely
+pyclipper
